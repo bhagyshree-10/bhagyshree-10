@@ -1,16 +1,18 @@
-## Hi there 👋
+# Bhagyshree Dafda
 
-<!--
-**bhagyshree-10/bhagyshree-10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering Student
 
-Here are some ideas to get you started:
+## About
+Passionate about frontend development and problem solving through code. Currently building projects with HTML, CSS and JavaScript while improving my Data Structures & Algorithms skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- Java
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+## Current Focus
+- Advanced JavaScript
+- DSA
+- Building real-world frontend projects
